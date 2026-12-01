@@ -10,3 +10,4 @@ int main () {
   cout << a.getX() << endl;
 }
 // this is a comment
+// comment 2
